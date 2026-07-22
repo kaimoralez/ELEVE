@@ -4,7 +4,9 @@ import { Button } from '../../components/common/Button';
 import { ProductCard } from '../../components/common/ProductCard';
 import './Home.css';
 
-// High-resolution fashion editorial imagery (Unsplash curada de luxo / editorial)
+// High-resolution fashion editorial imagery
+const HERO_IMAGE = 'https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1200&q=80';
+
 const FEATURED_PRODUCTS = [
   {
     id: 'eleve-01',
@@ -39,23 +41,37 @@ const FEATURED_PRODUCTS = [
 export function Home() {
   return (
     <div className="home-page">
-      {/* Editorial Hero Section */}
+      {/* Editorial Hero Section (Asymmetric Grid Layout) */}
       <section className="hero">
-        <div className="container hero__container">
-          <span className="label-caps hero__label">Coleção Outono / Inverno 2026</span>
-          <Heading as="h1" size="display-xl" className="hero__title">
-            O LUXO ATRAVÉS DO ESPAÇO E DA FORMA.
-          </Heading>
-          <p className="hero__description">
-            ÉLEVÉ redefine a alfaiataria contemporânea com precisão arquitetônica, minimalismo de alto contraste e materiais nobres selecionados.
-          </p>
-          <div className="hero__actions">
-            <Button variant="primary" size="lg">
-              Explorar Coleção
-            </Button>
-            <Button variant="text" size="lg">
-              Ver Manifesto
-            </Button>
+        <div className="container hero__grid">
+          <div className="hero__content">
+            <span className="label-caps hero__label">Coleção Outono / Inverno 2026</span>
+            <Heading as="h1" size="display-xl" className="hero__title">
+              O LUXO ATRAVÉS DO ESPAÇO E DA FORMA.
+            </Heading>
+            <p className="hero__description">
+              ÉLEVÉ redefine a alfaiataria contemporânea com precisão arquitetônica, minimalismo de alto contraste e materiais nobres selecionados.
+            </p>
+            <div className="hero__actions">
+              <Button variant="primary" size="lg">
+                Explorar Coleção
+              </Button>
+              <Button variant="text" size="lg">
+                Ver Manifesto
+              </Button>
+            </div>
+          </div>
+
+          <div className="hero__image-wrapper">
+            <img 
+              src={HERO_IMAGE} 
+              alt="ÉLEVÉ High Fashion Architectural Tailoring" 
+              className="hero__image"
+              loading="eager"
+            />
+            <div className="hero__image-caption label-caps">
+              [LOOKBOOK 01 // PRECISÃO ARQUITETÔNICA]
+            </div>
           </div>
         </div>
       </section>
