@@ -1,0 +1,42 @@
+:root {
+  /* Colors - Monochromatic High-End Editorial */
+  --color-bg-primary: #FCF8F8;
+  --color-bg-surface: #FFFFFF;
+  --color-bg-surface-alt: #F6F3F2;
+  --color-text-primary: #1C1B1B;
+  --color-text-muted: #444748;
+  --color-border: #E5E2E1;
+  --color-border-dark: #747878;
+  --color-accent-cta: #000000;
+  --color-accent-text: #FFFFFF;
+
+  /* Typography */
+  --font-headline: 'Hanken Grotesk', sans-serif;
+  --font-body: 'Inter', sans-serif;
+
+  /* Font Sizes */
+  --font-size-display-xl: 80px;
+  --font-size-headline-lg: 48px;
+  --font-size-headline-md: 32px;
+  --font-size-headline-sm: 24px;
+  --font-size-body-lg: 18px;
+  --font-size-body-md: 16px;
+  --font-size-label-caps: 12px;
+
+  /* Line Heights */
+  --line-height-tight: 1.0;
+  --line-height-heading: 1.1;
+  --line-height-body: 1.6;
+
+  /* Spacing Scale (Base 8px) */
+  --spacing-xs: 8px;
+  --spacing-sm: 16px;
+  --spacing-md: 32px;
+  --spacing-lg: 64px;
+  --spacing-xl: 128px;
+  --container-max-width: 1440px;
+
+  /* Transition & Border Radius */
+  --border-radius-none: 0px;
+  --transition-smooth: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
