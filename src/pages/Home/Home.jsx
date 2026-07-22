@@ -4,8 +4,8 @@ import { Button } from '../../components/common/Button';
 import { ProductCard } from '../../components/common/ProductCard';
 import './Home.css';
 
-// High-resolution architectural fashion editorial imagery matching the user design reference
-const HERO_IMAGE = 'https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=2000&q=85';
+// High-resolution architectural fashion woman image from ImageKit
+const HERO_IMAGE_URL = 'https://ik.imagekit.io/9dtob9mxk/beautiful-fashion-woman-posing-with-elegant-suit.jpg';
 
 const FEATURED_PRODUCTS = [
   {
@@ -43,9 +43,10 @@ export function Home() {
     <div className="home-page">
       {/* Full-bleed Architectural Hero Banner */}
       <section className="hero-fullscreen">
-        <div 
-          className="hero-fullscreen__bg" 
-          style={{ backgroundImage: `url(${HERO_IMAGE})` }}
+        <img 
+          src={HERO_IMAGE_URL} 
+          alt="ÉLEVÉ High Fashion Editorial" 
+          className="hero-fullscreen__img-element"
         />
         <div className="hero-fullscreen__overlay" />
 
